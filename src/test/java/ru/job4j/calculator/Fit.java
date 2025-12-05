@@ -1,4 +1,4 @@
-package ru.job4j.converter.calculator;
+package ru.job4j.calculator;
 
 public class Fit {
     public static double manWeight(short height) {
