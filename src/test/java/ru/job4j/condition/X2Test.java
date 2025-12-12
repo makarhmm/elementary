@@ -1,9 +1,9 @@
 package ru.job4j.condition;
 
+import condition.X2;
 import org.junit.jupiter.api.Test;
 
 import static org.assertj.core.api.Assertions.*;
-
 
 class X2Test {
 
@@ -66,6 +66,4 @@ class X2Test {
 
         assertThat(result).isEqualTo(expected);
     }
-
-
 }

@@ -1,5 +1,6 @@
 package ru.job4j.calculator;
 
+import calculator.Fit;
 import org.junit.jupiter.api.Test;
 import static org.assertj.core.api.Assertions.*;
 
@@ -14,7 +15,7 @@ class FitTest {
     }
 
     @Test
-    void whenWoman170Then69(){
+    void whenWoman170Then69() {
         short input = 170;
         double expected = 69;
         double output = Fit.womanWeight(input);
